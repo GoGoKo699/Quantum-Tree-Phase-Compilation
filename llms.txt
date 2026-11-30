@@ -10,6 +10,7 @@
 - [Finite-order robustness](science/robustness.md): rectangular Fourier witness, fixed-error thresholds, coherent circuits.
 - [Irrational-angle lower bound](science/approximate-irrational.md): continued-fraction construction, approximate rank witness and regime limits.
 - [Resources](science/resources.md): local arithmetic, scratch, feedforward, and depth under the hardware model.
+- [Combined addressed and collective phases](science/fused-addressed-phase.md): shared residue, cut spectrum, and the six-gate approximation.
 - [Related work](references/RELATED_WORK.md): inherited arithmetic, uncomputation and nearby operational tasks.
 
 ## Learning and verification

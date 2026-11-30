@@ -258,7 +258,7 @@ The first 11 milestones build the compilation task from individual qubit labels,
 
 **Central question.** Why do nearby receive buffers have cleanup dependencies?
 
-**Understanding target.** Trace the order from parent measurement to sender correction to reversal of arithmetic, then release the next level.
+**Understanding target.** Trace the order from parent measurement to sender correction to reversal of arithmetic, then release the next level. Repeat the argument with a three-bit residue carrying both weight and one address bit in the [combined phase](../science/fused-addressed-phase.md).
 
 **Dependencies and role.** M15, M19–M20. Assembles a full deterministic cleanup protocol.
 
@@ -330,7 +330,7 @@ The first 11 milestones build the compilation task from individual qubit labels,
 
 **Central question.** What fixed error follows from saving a gate at order eight?
 
-**Understanding target.** Bound acceptance of the target projector branch by branch and minimize the resulting gap over the allowed ranks.
+**Understanding target.** Bound acceptance of the target projector branch by branch and minimize the resulting gap over the allowed ranks. In the [two-bit combined phase](../science/fused-addressed-phase.md), compute how much of the weighted cut spectrum six gates can retain.
 
 **Dependencies and role.** M10, M14, M26. Extends the exact gate accounting to the stated finite-error regime.
 
@@ -370,6 +370,6 @@ The first 11 milestones build the compilation task from individual qubit labels,
 
 **Dependencies and role.** M01–M29. Integrates the model and contributions into an end-to-end compilation decision.
 
-**Conceptual connection.** The proof and finite checks identify an exact link law, an exact fixed-error threshold at order eight, and an additive-constant fixed-error result for fixed badly approximable irrational angles.
+**Conceptual connection.** The proof and finite checks identify an exact link law, an exact fixed-error threshold at order eight, and an additive-constant fixed-error result for fixed badly approximable irrational angles. The [combined phase](../science/fused-addressed-phase.md) illustrates how fixing which table qubits both gates act on can lower the exact link cost.
 
 **Read.** [Model and claims](../science/model.md), [Exact compiler](../science/exact-compiler.md), [Measurement cleanup](../science/phase-readout.md), [Robustness](../science/robustness.md), [Irrational-angle bounds](../science/approximate-irrational.md), [Resource accounting](../science/resources.md), [Finite checks](../verification/check_science.py).

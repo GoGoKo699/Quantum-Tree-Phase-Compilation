@@ -17,6 +17,10 @@ All edges attain this profile in the same circuit. Each edge of width $`m_e`$ se
 | Fixed error at badly approximable irrational angles | On every link, the exact profile is optimal to within an additive constant at fixed error and angle. |
 | Coherent cleanup | Reverse the upward copy gates. At the angle of the order-eight example, a star with one data qubit per leaf needs exactly twice the link gates with clean coherent cleanup. |
 
+## Sister project
+
+[Quantum Distributed Addressed Phases](https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases) studies a distributed lookup on quantum tables. When those same tables also receive the collective Ising phase at $`\pi/4`$, the [combined compiler](science/fused-addressed-phase.md) uses three link CNOTs per edge for one-bit addresses, saving one or two against serial compilation. For two address bits on a four-module path, the exact link profile is 6, 7, 6.
+
 ## Run the compiler
 
 1. Root the hardware tree at a data-weighted centroid. Give each receiving port a clean register wide enough for its child subtree's exact weight or its residue modulo the phase order.
@@ -34,6 +38,7 @@ See the [complete circuit](science/exact-compiler.md) and the [resource ledger](
 | How does measurement erase a count without dephasing data? | [Count readout and correction](science/phase-readout.md) |
 | When does approximation preserve the link budget? | [Finite-order robustness](science/robustness.md) and [irrational-angle lower bound](science/approximate-irrational.md) |
 | How much computation and classical traffic does the circuit use? | [Resources](science/resources.md) |
+| How can the table weight and address share a link? | [Combined addressed and collective phases](science/fused-addressed-phase.md) |
 | Which ingredients and comparison tasks were established earlier? | [Related work](references/RELATED_WORK.md) |
 
 ## Learn and reproduce
@@ -42,6 +47,7 @@ The educational anchor is **John Watrous, *The Theory of Quantum Information* (2
 
 ```bash
 python3 verification/check_science.py
+python3 verification/verify_fused_phase.py
 ```
 
 The [verification guide](verification/README.md) describes the circuit interpreter, exact phase bookkeeping, and finite test scope.
