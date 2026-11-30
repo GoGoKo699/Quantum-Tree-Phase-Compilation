@@ -25,7 +25,7 @@ The exact theorem permits local arbitrary-angle gates. A finite-order angle can 
 When deleting edge $`e`$ leaves $`s_e`$ data qubits on the side with fewer data qubits, define
 
 ```math
-d=\operatorname{ord}(e^{i\theta}),\qquad r_e=\min\{s_e+1,d\},\qquad m_e=\lceil\log_2 r_e\rceil.
+d=\mathrm{ord}(e^{i\theta}),\qquad r_e=\min\{s_e+1,d\},\qquad m_e=\lceil\log_2 r_e\rceil.
 ```
 
 Use $`d=\infty`$ for an incommensurate angle. Every exact protocol needs at least $`m_e`$ link gates on edge $`e`$. One circuit simultaneously attains the bound on all edges with exactly $`m_e`$ upward CNOTs and $`m_e`$ classical bits in one downward message per edge. It copies binary subtree weights coherently, applies local phases to pairs of groups when their paths meet, and clears the copies by local measurements and feedforward. The expression counts every original data qubit once, regardless of placement and regardless of the input superposition.

@@ -15,7 +15,7 @@ All edges attain this profile in the same circuit. Each edge of width $`m_e`$ se
 | Exact channel, any known angle | The circuit meets each native link minimum simultaneously. |
 | Fixed error at the non-Clifford angle $`\pi/4`$ | Below half-diamond error $`1/5`$, the exact link profile is still necessary with at least 14 data qubits. |
 | Fixed error at badly approximable irrational angles | On every link, the exact profile is optimal to within an additive constant at fixed error and angle. |
-| Coherent cleanup | Reverse the communication at most once. An occupied star can require nearly twice the link gates of measured cleanup. |
+| Coherent cleanup | Reverse the upward copy gates. At the angle of the order-eight example, a star with one data qubit per leaf needs exactly twice the link gates with clean coherent cleanup. |
 
 ## Run the compiler
 
