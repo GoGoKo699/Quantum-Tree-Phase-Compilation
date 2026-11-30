@@ -29,7 +29,7 @@ Write the local table bits as $`z_{v0},z_{v1}`$, the local weight as $`w_v=z_{v0
 
 ```math
 \sum_v\left[\binom{w_v}{2}+4z_{v0}+4a_vw_v\right]
-+\sum_{u<v} q_uq_v,\qquad
++\sum_{u\lt v} q_uq_v,\qquad
 q_v=w_v+4a_v\pmod 8 .
 ```
 
