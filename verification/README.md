@@ -4,6 +4,7 @@ Use Python 3.10 or later. The reference compiler and checks use the standard lib
 
 ```bash
 python3 verification/check_science.py
+python3 verification/verify_fused_phase.py
 ```
 
 [The compiler](reference_circuit.py) takes the numbers of data qubits at each module, the undirected links between modules, and the order of the chosen phase. Use `None` for an incommensurate angle. It returns a sequential gate list with module addresses, the weighted centroid, and the binary width of every link. Data wires follow module order. Register bits are little endian.
@@ -24,3 +25,7 @@ The gate list expands integer and residue accumulation into local X, CNOT and To
 For a chosen computational-basis label and measurement record, the interpreter follows the emitted gates and returns the integer phase exponent, the binary measurement sign and the branch probability. Every branch acts diagonally. Equality of all basis amplitudes for one circuit and one record therefore gives equality on arbitrary superpositions and on inputs with an untouched reference for that circuit and record. The interpreter also checks that every data wire is returned and every scratch wire is cleared.
 
 The finite checks cover weighted trees with data-free relay sites, finite phase orders including non-dyadic values, and exact integer accumulation for an incommensurate angle. They check the resource profile, measured phases, sender corrections, and the 15-module example with 22 link CNOTs and 22 classical bits. Separate diagnostics check small cut ranks and the row overlaps of finite-order Fourier witnesses. The [proof of the compiler](../science/exact-compiler.md) and the [robustness argument](../science/robustness.md) give the all-size channel and resource guarantees.
+
+## Combined phase
+
+[The combined-phase check](verify_fused_phase.py) verifies small-tree phase and cleanup identities, exact modular ranks of cut matrices, the weighted Fourier witness, and the cyclic window labels. The [scientific account](../science/fused-addressed-phase.md) gives the general channel and resource arguments.

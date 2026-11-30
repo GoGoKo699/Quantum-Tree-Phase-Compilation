@@ -42,3 +42,9 @@ Across a cut with side weights $`a,b`$, removing phases confined to either side 
 Robustness requires the target's Schmidt weights as well as their count. At finite order $`d`$, give the larger side orthogonal basis representatives of weights zero through $`d-1`$. Uniformly superposing them makes the distinct phase rows orthogonal. The resulting flat Schmidt spectrum limits the overlap of every smaller-rank branch, which gives a bound on the probability of accepting the ideal target. See the [robustness proof](../science/robustness.md) for the finite-size and error conditions.
 
 For fixed badly approximable irrational values of $`\theta/(2\pi)`$, the [irrational-angle analysis](../science/approximate-irrational.md) uses a nearby rational Fourier witness. At fixed half-diamond error below one, the resulting lower bound puts the exact compiler within an additive constant of the optimum on every link.
+
+## When a lookup also contributes a phase
+
+The [combined addressed and collective phase](../science/fused-addressed-phase.md) acts on the same tables in both gates. With one address bit, the table weight and XOR address share a residue modulo eight. Use Watrous §§2.2–2.3 to follow the channel branch produced by copying and then measuring that residue.
+
+The two-bit example uses a weighted product input to fill the Fourier modes of its cut matrix. Apply the singular-value decomposition in §1.1.3 and the projector test and channel norm in Chapter 3 to see how its six-gate converse differs from the earlier flat-spectrum argument. On the constructive side, compare the conditioned label copies with the scaled ideal Kraus operator that appears after the measurement outcomes are combined.
