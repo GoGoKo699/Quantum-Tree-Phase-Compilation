@@ -1,0 +1,20 @@
+# Quantum Tree Phase Compilation
+
+> Exact native-link compilation of a collective Ising phase on modular hardware trees, with a finite-order fixed-error theorem and an irrational-angle lower bound.
+
+## Scientific account
+
+- [Model and results](science/model.md): arbitrary data and references, allowed link primitives, hard resource budgets, exact count theorem.
+- [Exact compiler](science/exact-compiler.md): weighted centroid, Hamming weight registers, local phase decomposition, cut-rank converse.
+- [Phase readout](science/phase-readout.md): bitwise X cleanup, reverse classical messages, and parallel Fourier variant.
+- [Finite-order robustness](science/robustness.md): rectangular Fourier witness, fixed-error thresholds, coherent circuits.
+- [Irrational-angle lower bound](science/approximate-irrational.md): continued-fraction construction, approximate rank witness and regime limits.
+- [Resources](science/resources.md): local arithmetic, scratch, feedforward, and depth under the hardware model.
+- [Related work](references/RELATED_WORK.md): inherited arithmetic, uncomputation and nearby operational tasks.
+
+## Learning and verification
+
+- [Learning route](learning/README.md): anchor and worked example.
+- [Watrous bridge](learning/WATROUS_BRIDGE.md): source sections and translation to the circuit model.
+- [Thirty milestones](learning/MILESTONES.md): background and research narrative.
+- [Verification](verification/README.md): executable checks and their limits.
